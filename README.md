@@ -11,7 +11,7 @@ Bu depo, [**Revivedx/SavageWindRecomp**](https://github.com/Revivedx/SavageWindR
 1. **Yerleşik Türkçe Menü Çevirisi (`main` dalı) — ✅ Resmi `test` Dalına Kabul Edildi**
    * [**PR #1396**](https://github.com/Revivedx/SavageWindRecomp/pull/1396): Savage Wind başlatıcı, Yapılandırma penceresi ve oyun içi F1 ayar menüleri için **1.714** satırlık eksiksiz Türkçe çeviri tablosu (`runtime/ui/i18n/tr.inc`), doküman güncellemeleri ve kayıt kaydı ([commit `bf2ceae`](https://github.com/Revivedx/SavageWindRecomp/commit/bf2ceae169279aeefe14fde00b0799497429e4d0)).
 2. **Otomatik Sistem Dili Algılama (`auto-menu-lang` dalı) — 🟡 İncelemede**
-   * [**PR #1529**](https://github.com/Revivedx/SavageWindRecomp/pull/1529): `Language > Text` ayarı `Auto (system)` iken Türkçe (`tr`), İbranice (`he`) ve Tayca (`th`) sistemlerde menülerin ek `SAVAGEWIND_MENU_LANG` ayarı olmadan otomatik kendi dilinde açılmasını sağlayan `language_menu_code()` geliştirmesi.
+   * [**PR #1529**](https://github.com/Revivedx/SavageWindRecomp/pull/1529): `Language > Text` ayarı `Auto (system)` iken Türkçe (`tr`) ve diğer dillerdeki sistemlerde menülerin ek `SAVAGEWIND_MENU_LANG` ayarı olmadan otomatik kendi dilinde açılmasını sağlayan `language_menu_code()` geliştirmesi.
 
 ---
 
